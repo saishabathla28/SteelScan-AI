@@ -1,0 +1,28 @@
+{
+  "size": 224,
+  "seed": 321,
+  "raw_class_counts": {
+    "crack": 30,
+    "normal": 30
+  },
+  "class_counts_by_split": {
+    "train": {
+      "No Crack Detected": 21,
+      "Crack Detected": 21
+    },
+    "validation": {
+      "No Crack Detected": 3,
+      "Crack Detected": 6
+    },
+    "test": {
+      "No Crack Detected": 6,
+      "Crack Detected": 3
+    }
+  },
+  "components": {
+    "train": 14,
+    "validation": 3,
+    "test": 3
+  },
+  "excluded": []
+}
