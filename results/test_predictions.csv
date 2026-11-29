@@ -1,0 +1,10 @@
+source,component,label,prediction,probability,false_negative
+broken/2024-07-26--16-30-24_GX433723.png,broken-capture-block-10,1,0,0.49843866,True
+broken/2024-07-26--16-30-34_GX433723.png,broken-capture-block-10,1,0,0.49823928,True
+broken/2024-07-26--16-30-46_GX433723.png,broken-capture-block-10,1,0,0.49822798,True
+ok/2024-07-26--14-46-21_GX433723.png,ok-capture-block-05,0,1,0.5003397,False
+ok/2024-07-26--14-46-32_GX433723.png,ok-capture-block-05,0,1,0.5002832,False
+ok/2024-07-26--14-46-43_GX433723.png,ok-capture-block-05,0,1,0.50025105,False
+ok/2024-07-26--14-50-33_GX433723.png,ok-capture-block-07,0,1,0.50059223,False
+ok/2024-07-26--14-50-44_GX433723.png,ok-capture-block-07,0,1,0.5002796,False
+ok/2024-07-26--14-50-54_GX433723.png,ok-capture-block-07,0,1,0.5002475,False

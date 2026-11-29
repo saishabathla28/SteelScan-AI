@@ -1,0 +1,43 @@
+{
+  "model_sha256": "7406c52fa5b77a89e1c132752304956759caa6233f450c20a91dbde57d9afe0e",
+  "splits_sha256": "cb7b49e79fee037ac1a1f1d771a6ed62c8cbf366991c49f805ba151ed3f281f9",
+  "threshold": 0.5,
+  "test_images": 9,
+  "accuracy": 0.0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "auc": 0.0,
+  "true_negative": 0,
+  "false_positive": 6,
+  "false_negative": 3,
+  "true_positive": 0,
+  "false_negative_rate": 1.0,
+  "classification_report": {
+    "No Crack Detected": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 6.0
+    },
+    "Crack Detected": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "accuracy": 0.0,
+    "macro avg": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 9.0
+    },
+    "weighted avg": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 9.0
+    }
+  }
+}
