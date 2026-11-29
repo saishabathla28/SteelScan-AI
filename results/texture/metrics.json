@@ -1,0 +1,45 @@
+{
+  "model_sha256": "dac8a2adda714609db9886e9c9f341845eed88d5f960b5ac984fabf1304aee96",
+  "splits_sha256": "6680d34aa405eb8b64d0723c1d384c1e551b0d693b0c22b5aae511a88fd4352a",
+  "threshold": 0.5,
+  "test_images": 27,
+  "accuracy": 0.8518518518518519,
+  "precision": 0.8333333333333334,
+  "recall": 0.9375,
+  "f1": 0.8823529411764706,
+  "auc": 0.9715909090909091,
+  "true_negative": 8,
+  "false_positive": 3,
+  "false_negative": 1,
+  "true_positive": 15,
+  "false_negative_rate": 0.0625,
+  "classification_report": {
+    "No Crack Detected": {
+      "precision": 0.8888888888888888,
+      "recall": 0.7272727272727273,
+      "f1-score": 0.8,
+      "support": 11.0
+    },
+    "Crack Detected": {
+      "precision": 0.8333333333333334,
+      "recall": 0.9375,
+      "f1-score": 0.8823529411764706,
+      "support": 16.0
+    },
+    "accuracy": 0.8518518518518519,
+    "macro avg": {
+      "precision": 0.8611111111111112,
+      "recall": 0.8323863636363636,
+      "f1-score": 0.8411764705882353,
+      "support": 27.0
+    },
+    "weighted avg": {
+      "precision": 0.8559670781893004,
+      "recall": 0.8518518518518519,
+      "f1-score": 0.84880174291939,
+      "support": 27.0
+    }
+  },
+  "training_splits_sha256": "8edbf80c523534f0c87c2fea15676edb348fddcb0c69e80193017fefc3ad4a18",
+  "cohort": "27 new same-camera sheet-metal captures"
+}
