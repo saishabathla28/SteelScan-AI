@@ -1,0 +1,22 @@
+<style>
+[data-testid="stAppViewContainer"] {
+    background: radial-gradient(ellipse at 95% 0%, #142a44 0%, #0b1220 48%);
+}
+[data-testid="stSidebar"] { border-right: 1px solid #26364c; }
+[data-testid="stHeader"] { background: #0b1220; }
+.block-container { max-width: 1320px; padding-top: 3.25rem; }
+[data-testid="stMetric"] {
+    background: linear-gradient(150deg, #18283e, #111c2e);
+    border: 1px solid #2b4059;
+    border-radius: 14px;
+    padding: .9rem 1.05rem;
+}
+[data-testid="stMetricValue"] { font-variant-numeric: tabular-nums; }
+[data-testid="stFileUploaderDropzone"] { border: 1px dashed #476789; border-radius: 12px; }
+[data-testid="stDataFrame"] { border-radius: 10px; overflow: hidden; }
+.inspection-status { padding: .75rem 1rem; border-radius: .6rem; font-weight: 700; }
+@media (max-width: 680px) {
+    .block-container { padding-top: 2.6rem; }
+    [data-testid="stMetric"] { padding: .55rem .65rem; }
+}
+</style>
