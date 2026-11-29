@@ -1,0 +1,4 @@
+# These manifests are fingerprinted byte for byte by the app.
+data/processed/splits.csv -text
+results/texture/holdout.csv -text
+results/texture/training_splits.csv -text

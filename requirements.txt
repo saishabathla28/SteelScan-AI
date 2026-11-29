@@ -1,0 +1,11 @@
+tensorflow==2.18.1
+keras==3.8.0
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+Pillow==11.1.0
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.1
+seaborn==0.13.2
+streamlit==1.44.1
+pyarrow==19.0.1
